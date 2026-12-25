@@ -44,6 +44,8 @@ export default function LandingPage() {
           <li><a href="#how" onClick={(e) => { e.preventDefault(); scrollTo("how"); }}>How It Works</a></li>
           <li><a href="#benefits" onClick={(e) => { e.preventDefault(); scrollTo("benefits"); }}>Benefits</a></li>
           <li><a href="#who" onClick={(e) => { e.preventDefault(); scrollTo("who"); }}>For Who</a></li>
+          <li><a href="tel:9118091165">📞 +91 9118091165</a></li>
+          <li><a href="https://wa.me/919118091165" target="_blank" rel="noreferrer">💬 WhatsApp</a></li>
           <li><a href="#" className="lp-nav-cta" onClick={(e) => { e.preventDefault(); navigate("/selection"); }}>Get Started</a></li>
         </ul>
       </nav>
@@ -227,6 +229,34 @@ export default function LandingPage() {
         <p>© 2026 Inaamify &nbsp;|&nbsp; <a href="https://www.inaamify.com" target="_blank" rel="noreferrer">www.inaamify.com</a> &nbsp;|&nbsp; Contact: <a href="tel:9118091165">+91 9118091165</a> &nbsp;|&nbsp; Free for Customers &nbsp;|&nbsp; Paid System for Shop Owners</p>
         <p style={{ marginTop: ".4rem", fontSize: ".8rem" }}>Har Kharidari Par Inaam 🎁</p>
       </footer>
+
+      {/* FLOATING CALL & WHATSAPP BUTTONS */}
+      <div style={{ position: "fixed", bottom: "20px", right: "20px", zIndex: 999, display: "flex", flexDirection: "column", gap: "10px" }}>
+        <a
+          href="https://wa.me/919118091165"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="WhatsApp"
+          style={{
+            background: "#25D366", color: "#fff", width: "48px", height: "48px",
+            borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center",
+            fontSize: "22px", textDecoration: "none", boxShadow: "0 4px 12px rgba(0,0,0,0.25)"
+          }}
+        >
+          💬
+        </a>
+        <a
+          href="tel:9118091165"
+          aria-label="Call +91 9118091165"
+          style={{
+            background: "#800000", color: "#fff", width: "48px", height: "48px",
+            borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center",
+            fontSize: "20px", textDecoration: "none", boxShadow: "0 4px 12px rgba(0,0,0,0.25)"
+          }}
+        >
+          📞
+        </a>
+      </div>
     </div>
   );
 }
