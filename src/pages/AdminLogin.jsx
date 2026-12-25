@@ -145,6 +145,12 @@ export default function AdminLogin() {
           )}
         </div>
         <p className="text-center text-xs text-gray-400 mt-4">New here? Just login — account will be created automatically.</p>
+        <p className="text-center text-xs text-gray-500 mt-2">
+          Need help? Contact:{" "}
+          <a href="tel:9118091165" className="underline hover:text-gray-700 font-medium">
+            +91 9118091165
+          </a>
+        </p>
       </div>
     </div>
   );

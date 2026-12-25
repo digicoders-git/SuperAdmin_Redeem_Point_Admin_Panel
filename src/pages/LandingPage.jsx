@@ -224,7 +224,7 @@ export default function LandingPage() {
 
       {/* FOOTER */}
       <footer className="lp-footer">
-        <p>© 2026 Inaamify &nbsp;|&nbsp; <a href="https://www.inaamify.com" target="_blank" rel="noreferrer">www.inaamify.com</a> &nbsp;|&nbsp; Free for Customers &nbsp;|&nbsp; Paid System for Shop Owners</p>
+        <p>© 2026 Inaamify &nbsp;|&nbsp; <a href="https://www.inaamify.com" target="_blank" rel="noreferrer">www.inaamify.com</a> &nbsp;|&nbsp; Contact: <a href="tel:9118091165">+91 9118091165</a> &nbsp;|&nbsp; Free for Customers &nbsp;|&nbsp; Paid System for Shop Owners</p>
         <p style={{ marginTop: ".4rem", fontSize: ".8rem" }}>Har Kharidari Par Inaam 🎁</p>
       </footer>
     </div>
