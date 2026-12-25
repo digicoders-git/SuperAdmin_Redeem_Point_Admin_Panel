@@ -89,7 +89,13 @@ export default function RoleSelection() {
         </div>
 
         {/* Footer */}
-        <div className="text-center mt-8">
+        <div className="text-center mt-8 space-y-2">
+          <p className="text-white/80 text-xs font-semibold">
+            Contact:{" "}
+            <a href="tel:9118091165" className="underline hover:text-white">
+              +91 9118091165
+            </a>
+          </p>
           <p className="text-white/50 text-xs font-medium">© 2026 Inaamify. All rights reserved.</p>
         </div>
       </div>
